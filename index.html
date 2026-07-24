@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Tabs</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="tabs-wrapper">
+      <div class="tab-list" role="tablist">
+        <button
+          class="tab-btn active"
+          role="tab"
+          aria-selected="true"
+          data-tab="tab1">
+          Overview
+        </button>
+        <button
+          class="tab-btn"
+          role="tab"
+          aria-selected="false"
+          data-tab="tab2">
+          Features
+        </button>
+        <button
+          class="tab-btn"
+          role="tab"
+          aria-selected="false"
+          data-tab="tab3">
+          Pricing
+        </button>
+        <button
+          class="tab-btn"
+          role="tab"
+          aria-selected="false"
+          data-tab="tab4">
+          FAQ
+        </button>
+      </div>
+
+      <div class="tab-panels">
+        <div class="tab-panel active" id="tab1">
+          <h2>Overview</h2>
+          <p>
+            This is the overview tab. It's shown by default when the page loads.
+          </p>
+        </div>
+        <div class="tab-panel" id="tab2">
+          <h2>Features</h2>
+          <p>This tab lists out the main features of the product or service.</p>
+        </div>
+        <div class="tab-panel" id="tab3">
+          <h2>Pricing</h2>
+          <p>This tab would show pricing plans and options.</p>
+        </div>
+        <div class="tab-panel" id="tab4">
+          <h2>FAQ</h2>
+          <p>This tab answers frequently asked questions.</p>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
